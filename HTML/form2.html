@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <form action="whereFormDataisGoing.html" method="post">
+      <table>
+        <tr>
+            <td>Name: </td>
+            <td><input type="text" name="name"></td>
+        </tr>
+        <tr>
+            <td>Father's Name: </td>
+            <td><input type="text" name="father_name"></td>
+        </tr>
+        <tr>
+            <td>Mother's Name: </td>
+            <td><input type="text" name="mother_name"></td>
+        </tr>
+        <tr>
+            <td>Contact: </td>
+            <td><input type="text" name="contact"></td>
+        </tr>
+        <tr>
+            <td>Gender: </td>
+            <td>
+              Male:<input type="radio" name="gender" value="male">
+              Female:<input type="radio" name="gender" value="female">
+              Prefer not to Say:
+              <input type="radio" name="gender" value="pnts">
+            </td>
+        </tr>
+         <tr>
+            <td>DOB: </td>
+            <td><input type="datetime-local" name="dob"></td>
+        </tr>
+         <tr>
+            <td>Email: </td>
+            <td><input type="email" name="email"></td>
+        </tr>
+        <tr>
+            <td>Password: </td>
+            <td><input type="password" name="pass"></td>
+        </tr>
+        <tr>
+            <td>Confirm Password: </td>
+            <td><input type="password" name="cpass"></td>
+        </tr>
+        <tr>
+            <td>
+                Address:
+            </td>
+            <td>
+                <textarea name="address" id="address"
+            cols="50" rows="4">
+                </textarea>
+           </td>
+        </tr>
+        <tr>
+            <td>Programme:</td>
+            <td>
+              BTECH:<input type="radio" name="prg" value="btech">
+              MCA:<input type="radio" name="prg" value="mca">
+              MBA:<input type="radio" name="prg" value="mba">
+              BBA:<input type="radio" name="prg" value="bba">
+              BCA:<input type="radio" name="prg" value="bca">
+           </td>
+        </tr>
+         <tr>
+            <td>Category:</td>
+            <td>
+              Gen:<input type="radio" name="category" value="gen">
+              Gen-EWS:<input type="radio" name="category" value="gen-ew">
+              OBC-NCL:<input type="radio" name="category" value="obc-ncl">
+              SC:<input type="radio" name="category" value="sc">
+              ST:<input type="radio" name="category" value="st">
+           </td>
+        </tr>
+        <tr>
+            <td>Religion:</td>
+            <td>
+                <select name="religion">
+                  Hindu<option value="hindu">Hindu</option>
+                  Muslim<option value="muslim">Muslim</option>
+                  Christian<option value="christian">Christian</option>
+                  Sikh<option value="sikh">Sikh</option>
+                  Other<option value="other">Other</option>
+                </select>
+           </td>
+        </tr>
+        <tr>
+            <td>10th Marks:</td>
+            <td>
+                <input type="text" name="10th_marks">
+           </td>
+        </tr>
+        <tr>
+            <td>12th Marks:</td>
+            <td>
+                <input type="text" name="12th_marks">
+           </td>
+        </tr>
+        <tr>
+            <td>
+                <input type="submit" value="Submit">
+                <input type="reset" value="Reset">
+            </td>
+        </tr>
+      </table>
+    </form>
+</body>
+</html>

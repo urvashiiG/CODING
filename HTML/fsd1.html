@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>DOM Practice</title>
+</head>
+<body>
+
+    <h1 id="heading">
+        This is Heading
+
+        <span id="span1">
+            This is Span
+            <p id="para">This is Paragraph</p>
+        </span>
+
+        <em id="em1">Hello</em>
+    </h1>
+    <div> 
+        <p id="para"> This is paragraph</p>
+    </div>
+
+    <script>
+
+        // Selecting Elements
+        let heading = document.getElementById("heading");
+        let span = document.getElementById("span1");
+        let para = document.getElementById("para");
+        let em = document.getElementById("em1");
+
+        console.log("========== HEADING ==========");
+        console.log(heading);
+
+        console.log("\n========== CHILDREN ==========");
+        console.log("childNodes :", heading.childNodes);
+        console.log("children :", heading.children);
+
+        console.log("\n========== FIRST CHILD ==========");
+        console.log("firstChild :", heading.firstChild);
+        console.log("firstElementChild :", heading.firstElementChild);
+
+        console.log("\n========== LAST CHILD ==========");
+        console.log("lastChild :", heading.lastChild);
+        console.log("lastElementChild :", heading.lastElementChild);
+
+        console.log("\n========== PARENT ==========");
+        console.log("Parent of span :", span.parentNode);
+        console.log("Parent Element of span :", span.parentElement);
+
+        console.log("\n========== SPAN SIBLINGS ==========");
+        console.log("nextSibling :", span.nextSibling);
+        console.log("nextElementSibling :", span.nextElementSibling);
+        console.log("previousSibling :", span.previousSibling);
+        console.log("previousElementSibling :", span.previousElementSibling);
+
+        console.log("\n========== EM SIBLINGS ==========");
+        console.log("nextSibling :", em.nextSibling);
+        console.log("nextElementSibling :", em.nextElementSibling);
+        console.log("previousSibling :", em.previousSibling);
+        console.log("previousElementSibling :", em.previousElementSibling);
+
+        console.log("\n========== PARAGRAPH ==========");
+        console.log("Parent :", para.parentElement);
+        console.log("Children :", para.children);
+        console.log("childNodes :", para.childNodes);
+        
+        //const newNode = document.createElement("span");
+        //newNode.textContent = "This is New Span";
+        //console.log(newNode)
+        //const newComment = document.createComment("This is New Comment")
+        //console.log(newComment)
+        //const newTextNode = document.createTextNode("This is New Text Node")
+        //console.log(newTextNode)
+        //heading.appendChild(newNode)
+       // heading.appendChild(newComment)
+        //heading.appendChild(newTextNode)
+        //console.log(heading)
+    </script>
+
+</body>
+</html>

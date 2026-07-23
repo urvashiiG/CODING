@@ -1,0 +1,13 @@
+import numpy as np
+p = np.empty([2,2])
+print(p)
+a1 = np.zeros([2,2])
+print(a1)
+a2 = np.zeros([2,2], dtype=int)
+print(a2)
+b = np.ones([2,2])
+print(b)
+c = np.full([2,2], 7)
+print(c)
+e = np.random.random([2,2])
+print(e)

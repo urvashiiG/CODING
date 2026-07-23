@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <form action="" onsubmit="validate()">
+        Name: <input type="text" id="t1">
+        Phone: <input type="text" id="t2">
+        Email: <input type="text" id="t3">
+        <button>submit</button>
+    </form>
+    <script>
+        var x=document.getElementById("t1");
+        var y=document.getElementById("t2");
+        var z=document.getElementById("t3");
+        function valid(){
+        if(x.value==" ")
+        {
+        alert("Name should be blank.");
+        }
+        var phone= /^[0-9]{10}$/;
+        var email= []
+        if(phone.test(y.value))
+        {
+            alert("Phone number is ok!.");
+        }
+        else{
+            alert("Phone NUmber is not ok!.");
+        }
+    }
+
+        
+    </script>
+</body>
+</html>

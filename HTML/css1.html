@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CSS Example</title>
+    <!--- External CSS --->
+    <link rel="stylesheet" href="style.css">
+    <!-- Internal CSS -->
+    <style>
+        div{
+            height: 200px;
+            width:200px;
+            background-color: chocolate;
+        }
+    </style>
+    </head>
+    <body>
+        <h1>Outside Heading</h1>
+        <div>
+            Div content 
+            <p>
+                This Paragraph is Inside Div
+            </p>
+            <H1>This Heading is Inside Div</H1>
+        </div>
+            <!-- Inline CSS -->
+            <h1 style="background-color: blueviolet;" >
+                Second Heading Outside Div
+            </h1>
+            <hr>
+            <span>This is a Span Outside.</span>
+           <!-- SELECTORs: Just to Find Elements for CSS
+            1. ID 
+            2. CLASS
+            3.ELEMENTAL
+            4.RELATIONAL SELECTOR (>, +, ~)
+            5. CONTEXTUAL SELECTOR (div p)
+            6. ATTRIBUTE SELECTOR
+            7.PSEUDO SELECTOR  -->
+            <p class = "A" >This is For Class Selectors</p>
+            <p id="A"> This is for ID Selectors. </p>
+            <ul>
+                <li>List Item 1</li>
+                <li>List Item 2</li>
+            </ul>
+    </body>
+</html>

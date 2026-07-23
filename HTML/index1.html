@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        //insertBefore 1. parent node 2. reference node
+        // parent = result
+        // reference node = result-> lastElementChild
+         var newValue = document.createElement("a")
+         newVlaue.textContent= "Click here"
+         newValue.hasAttribute("href", "")
+         var refNode = result.lastElementChild
+         result.insertBefore(newValue, refNode)
+         console.log(result)
+         var target = document.getElementById("para")
+         var refNode2 = document.getElementById("myspan")
+         result.insertBefore(target, refNode2)
+         console.log(result)
+    </script>
+</body>
+</html>

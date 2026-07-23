@@ -1,0 +1,52 @@
+/* Elemental Selector */ 
+span{
+    text-decoration: underline;
+    background-color: brown;
+}
+/*ID SELECTOR*/
+#A
+{
+    background-color: darkolivegreen;
+}
+/*Class Selector*/
+.A
+{
+    background-color: orangered;
+}
+
+/*Contextual Selector is Applicable for Grouped Element.*/
+ul li
+{
+    background-color: crimson;
+}
+div p
+{
+    background-color: green;
+    color: whitesmoke;
+}
+ul{
+    background-color: greenyellow;
+}
+/*Relational Selector*/
+div > h2
+{
+    background-color: cornflowerblue;
+}
+h2 + p
+{
+    background-color: green;
+}
+/* Attribute Selectors*/
+a[href= "next1.html"]
+{
+
+}
+a[href="next2.html"]
+{
+    background-color: antiquewhite ;
+}
+input[type="text"][name="tf1"]:focus
+{
+  background-color: black;
+  color: wheat;
+}
