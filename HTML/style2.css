@@ -1,0 +1,38 @@
+/* Elemental Selector */ 
+span{
+    text-decoration: underline;
+    background-color: brown;
+}
+/*ID SELECTOR*/
+#A
+{
+    background-color: darkolivegreen;
+}
+/*Class Selector*/
+.A
+{
+    background-color: orangered;
+}
+
+/*Contextual Selector is Applicable for Grouped Element.*/
+ul li
+{
+    background-color: crimson;
+}
+div p
+{
+    background-color: blue;
+    color: whitesmoke;
+}
+ul{
+    background-color: greenyellow;
+}
+/*Relational Selector*/
+div > h2
+{
+    background-color: cornflowerblue;
+}
+h2 + p
+{
+    background-color: green;
+}

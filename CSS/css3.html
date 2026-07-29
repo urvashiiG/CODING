@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+<style>
+    /*Pseudo class*/
+    input[type="text"]:focus{
+        background-color: yellow }
+        input[type="checkbox"]:checked{
+            width: 100px;
+            height: 100px;
+        }
+        /*Attribute selector*/
+        input[type="text"]
+        {
+        background-color: red 
+    }
+    /* Relational Selectors*/
+    div>p
+    {
+        background-color: blue;
+        color: white
+    }
+    h1 ~ p{
+        /*General Sibling*/
+        background-color: blueviolet;
+    }
+    h1 + p{
+        /*Immediate Sibling/Adjacent Sibling*/
+        background-color: brown;
+    }
+</style>
+</head>
+<body>
+    <form action="">
+        Name: <input type="text"
+        name="name" id="name1" autofocus>
+        <br>
+        Gender:
+        Male<input type="checkbox"
+        name="g1" id="g1" value="Male" checked>
+
+        Female<input type="checkbox"
+        name="g2" id="g2" value="female">
+    </form>
+
+    <hr>
+
+    <div>
+        This is Division
+        <p> Para 1</p>
+        <p> Para 2</p>
+        <h1>This is a Heading 1</h1>
+        <p> Para 3</p>
+        <p>Para 4</p>
+        </div>
+</body>
+</html>
